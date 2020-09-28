@@ -2,5 +2,4 @@ Bitcoinexchange is a collection of experiments with Blockchain API fount at: htt
 
 
 
-![](file:///C:/Users/mreznik/Documents/Screenshot%202020-09-28%20091140.png)
 
